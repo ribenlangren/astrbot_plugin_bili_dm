@@ -1,6 +1,6 @@
 name: astrbot_plugin_bili_dm
 display_name: B站私信助手
-version: "0.2.0"
+version: "1.0.0"
 author: ribenlangren
 repo: https://github.com/ribenlangren/astrbot_plugin_bili_dm
 short_desc: 自动回复B站私信，独立人设、带上下文、能看图
