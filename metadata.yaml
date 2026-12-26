@@ -5,7 +5,7 @@ author: ribenlangren
 repo: https://github.com/ribenlangren/astrbot_plugin_bili_dm
 short_desc: 自动回复B站私信，独立人设、带上下文、能看图
 desc: |
-  **B站私信自动回复插件**：后台轮询 B站 未读私信，用插件内单独配置的人设调用大模型生成回复并发送。
+    B站私信自动回复插件：后台轮询 B站 未读私信，用插件内单独配置的人设调用大模型生成回复并发送。
 
   - 与 AstrBot 主对话管线解耦：不注入长期记忆、不携带工具与表情包；
   - 按对方 uid 保留最近几条上下文；
