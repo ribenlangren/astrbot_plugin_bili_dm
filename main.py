@@ -117,7 +117,7 @@ class BiliDM:
     "astrbot_plugin_bili_dm",
     "local",
     "B站私信自动回复（单独人设、轻量、不接主管线）",
-    "0.2.0",
+    "1.0.0",
 )
 class BiliDMPlugin(Star):
     def __init__(self, context: Context, config=None):
